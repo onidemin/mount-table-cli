@@ -1,0 +1,9 @@
+[package]
+name = "mount-table-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Maya Wallace"]
+description = "Print mounted filesystems filtered by type and options."
+license = "MIT"
+
+[dependencies]
