@@ -50,6 +50,7 @@ pub fn parse_line(line: &str) -> Option<MountEntry> {
         fstype: decode_field(fstype),
         options: options
             .split(',')
+            .filter(|option| !option.is_empty())
             .map(decode_field)
             .collect(),
     })
